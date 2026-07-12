@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../core-types" },
+    { "path": "../event-sourcing" },
+    { "path": "../observability" },
+    { "path": "../workflow-engine" },
+    { "path": "../autonomous-goals" },
+    { "path": "../cognitive-graph" },
+    { "path": "../meta-cognition" },
+    { "path": "../memory-engine" }
+  ]
+}

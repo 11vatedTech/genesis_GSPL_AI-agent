@@ -1,0 +1,21 @@
+{
+  "name": "@genesis/autonomous-execution",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/event-sourcing": "workspace:*",
+    "@genesis/observability": "workspace:*",
+    "@genesis/workflow-engine": "workspace:*",
+    "@genesis/autonomous-goals": "workspace:*",
+    "@genesis/cognitive-graph": "workspace:*",
+    "@genesis/meta-cognition": "workspace:*",
+    "@genesis/memory-engine": "workspace:*"
+  }
+}

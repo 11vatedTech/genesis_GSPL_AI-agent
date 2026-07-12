@@ -1,0 +1,33 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "rootDir": "./src"
+  },
+  "include": ["src/**/*.ts"],
+  "references": [
+    { "path": "../core-types" },
+    { "path": "../event-sourcing" },
+    { "path": "../observability" },
+    { "path": "../cognitive-graph" },
+    { "path": "../memory-engine" },
+    { "path": "../autonomous-execution" },
+    { "path": "../multi-agent" },
+    { "path": "../engineering-workspace" },
+    { "path": "../workflow-engine" },
+    { "path": "../meta-cognition" },
+    { "path": "../model-router" },
+    { "path": "../validation-pipeline" },
+    { "path": "../repository-intelligence" },
+    { "path": "../engineering-executor" },
+    { "path": "../execution-history" },
+    { "path": "../git-integration" },
+    { "path": "../world-model" },
+    { "path": "../reasoning-engine" },
+    { "path": "../research-engine" },
+    { "path": "../planning-engine" },
+    { "path": "../architecture-engine" },
+    { "path": "../simulation-engine" },
+    { "path": "../engineering-physics" }
+  ]
+}

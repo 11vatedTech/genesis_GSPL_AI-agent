@@ -1,0 +1,30 @@
+{
+  "name": "@genesis/engineering-executor",
+  "version": "2.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc", "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/world-model": "workspace:*",
+    "@genesis/cognitive-runtime": "workspace:*",
+    "@genesis/model-router": "workspace:*",
+    "@genesis/event-sourcing": "workspace:*",
+    "@genesis/observability": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/reasoning-engine": "workspace:*",
+    "@genesis/research-engine": "workspace:*",
+    "@genesis/planning-engine": "workspace:*",
+    "@genesis/architecture-engine": "workspace:*",
+    "@genesis/task-graph": "workspace:*",
+    "@genesis/simulation-engine": "workspace:*",
+    "@genesis/workflow-engine": "workspace:*",
+    "@genesis/repository-intelligence": "workspace:*",
+    "@genesis/engineering-physics": "workspace:*",
+    "@genesis/workspace": "workspace:*",
+    "@genesis/ollama-provider": "workspace:*",
+    "@genesis/runtime-core": "workspace:*",
+    "@genesis/gspl-compiler": "workspace:*"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@genesis/continual-learning",
+  "version": "0.1.0",
+  "description": "Cycle 13 — Continual Learning: Experience Replay, Heuristic Evolution, Rule Induction, Abstraction Formation. Wires meta-cognition, memory-engine, world-model-evolution, and cognitive-kernel into a self-improving learning system.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
+  },
+  "keywords": ["gspl", "genesis", "continual-learning", "self-improvement", "heuristic-evolution"],
+  "license": "MIT",
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/meta-cognition": "workspace:*",
+    "@genesis/world-model-evolution": "workspace:*",
+    "@genesis/cognitive-kernel": "workspace:*",
+    "@genesis/autonomous-execution": "workspace:*"
+  }
+}

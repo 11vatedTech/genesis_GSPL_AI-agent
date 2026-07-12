@@ -1,0 +1,31 @@
+{
+  "name": "@genesis/cognitive-kernel",
+  "version": "0.1.0",
+  "description": "Cognitive Kernel facade — Working Memory + Episodic Memory + Executive Control + SEC Runtime bridge. Wires cognitive-graph + meta-cognition + workflow-engine + memory-engine + autonomous-execution + world-model into a single coherent facade that the SEC runtime can drive.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
+  },
+  "keywords": [
+    "gspl",
+    "genesis",
+    "cognitive-architecture",
+    "working-memory",
+    "episodic-memory",
+    "executive-control",
+    "sec"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/cognitive-graph": "workspace:*",
+    "@genesis/meta-cognition": "workspace:*",
+    "@genesis/workflow-engine": "workspace:*",
+    "@genesis/autonomous-execution": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/world-model": "workspace:*"
+  }
+}

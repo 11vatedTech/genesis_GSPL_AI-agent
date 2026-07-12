@@ -1,0 +1,35 @@
+// GSPL Sample — Complete Seed + Gene + Invariant Pipeline
+// ===========================================================
+
+seed AutonomousEngineer {
+  capability: CodeGenerator,
+  goal: ArchitectureDesigner,
+}
+
+gene capability CodeGenerator {
+  language: string,
+  target: string,
+  dependencies: [ModelRouter, ValidationPipeline],
+  invariant SafeGeneration {
+    check: true,
+    severity: error,
+    message: "Generator confidence must exceed threshold"
+  },
+}
+
+gene goal ArchitectureDesigner {
+  patterns: [string],
+  max_depth: number,
+  auto_approve: boolean,
+  invariant DesignReview {
+    check: max_depth > 0,
+    severity: warning,
+    message: "Design depth must be positive"
+  },
+}
+
+invariant GlobalSafety {
+  check: true,
+  severity: error,
+  message: "Global safety invariant — always active"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@genesis/validation-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc", "typecheck": "tsc --noEmit" },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/static-analysis": "workspace:*",
+    "@genesis/engineering-physics": "workspace:*",
+    "@genesis/repository-intelligence": "workspace:*"
+  }
+}

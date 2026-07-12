@@ -1,0 +1,34 @@
+{
+  "name": "@genesis/engineering-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/event-sourcing": "workspace:*",
+    "@genesis/observability": "workspace:*",
+    "@genesis/cognitive-graph": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/autonomous-execution": "workspace:*",
+    "@genesis/workflow-engine": "workspace:*",
+    "@genesis/model-router": "workspace:*",
+    "@genesis/reasoning-engine": "workspace:*",
+    "@genesis/research-engine": "workspace:*",
+    "@genesis/planning-engine": "workspace:*",
+    "@genesis/architecture-engine": "workspace:*",
+    "@genesis/simulation-engine": "workspace:*",
+    "@genesis/validation-pipeline": "workspace:*",
+    "@genesis/repository-intelligence": "workspace:*",
+    "@genesis/engineering-physics": "workspace:*",
+    "@genesis/git-integration": "workspace:*",
+    "@genesis/execution-history": "workspace:*",
+    "@genesis/engineering-executor": "workspace:*",
+    "@genesis/meta-cognition": "workspace:*",
+    "@genesis/multi-agent": "workspace:*"
+  }
+}

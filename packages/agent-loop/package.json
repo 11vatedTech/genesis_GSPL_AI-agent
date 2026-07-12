@@ -1,0 +1,36 @@
+{
+  "name": "@genesis/agent-loop",
+  "version": "0.1.0",
+  "description": "Cycle 12 — SE Agent Loop: Observe→Reason→Plan→Act→Verify→Reflect→Learn cycle that wires all Genesis engines into a single autonomous cognitive agent.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist tsconfig.tsbuildinfo"
+  },
+  "keywords": ["gspl", "genesis", "agent-loop", "cognitive-architecture", "autonomous-agent"],
+  "license": "MIT",
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/cognitive-kernel": "workspace:*",
+    "@genesis/engineering-executor": "workspace:*",
+    "@genesis/workflow-engine": "workspace:*",
+    "@genesis/autonomous-execution": "workspace:*",
+    "@genesis/autonomous-goals": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/meta-cognition": "workspace:*",
+    "@genesis/gspl-reasoning": "workspace:*",
+    "@genesis/planning-engine": "workspace:*",
+    "@genesis/decision-engine": "workspace:*",
+    "@genesis/tool-ecosystem": "workspace:*",
+    "@genesis/event-sourcing": "workspace:*",
+    "@genesis/observability": "workspace:*",
+    "@genesis/execution-history": "workspace:*",
+    "@genesis/world-model-evolution": "workspace:*",
+    "@genesis/model-router": "workspace:*",
+    "@genesis/cognitive-graph": "workspace:*",
+    "@genesis/world-model": "workspace:*",
+    "@genesis/continual-learning": "workspace:*"
+  }
+}

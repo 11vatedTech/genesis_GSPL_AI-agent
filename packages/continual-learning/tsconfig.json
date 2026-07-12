@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "outDir": "dist", "rootDir": "src" },
+  "include": ["src/**/*"],
+  "references": [
+    { "path": "../core-types" },
+    { "path": "../memory-engine" },
+    { "path": "../meta-cognition" },
+    { "path": "../world-model-evolution" },
+    { "path": "../cognitive-kernel" },
+    { "path": "../autonomous-execution" }
+  ]
+}

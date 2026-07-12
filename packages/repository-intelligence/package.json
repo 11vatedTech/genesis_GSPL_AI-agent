@@ -1,0 +1,16 @@
+{
+  "name": "@genesis/repository-intelligence",
+  "version": "0.2.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/world-model": "workspace:*",
+    "@genesis/decision-engine": "workspace:*"
+  }
+}

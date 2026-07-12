@@ -1,0 +1,25 @@
+{
+  "name": "@genesis/cognitive-runtime",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@genesis/core-types": "workspace:*",
+    "@genesis/world-model": "workspace:*",
+    "@genesis/reality-engine": "workspace:*",
+    "@genesis/decision-engine": "workspace:*",
+    "@genesis/planning-engine": "workspace:*",
+    "@genesis/architecture-engine": "workspace:*",
+    "@genesis/task-graph": "workspace:*",
+    "@genesis/engineering-physics": "workspace:*",
+    "@genesis/capability-engine": "workspace:*",
+    "@genesis/memory-engine": "workspace:*",
+    "@genesis/event-sourcing": "workspace:*",
+    "@genesis/repository-intelligence": "workspace:*"
+  }
+}
